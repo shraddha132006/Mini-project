@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+temp_audio.wav
+temp_image.jpg
+traffic_analysis_logs.csv
+traffic_signal_history.csv

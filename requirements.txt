@@ -1,0 +1,11 @@
+
+streamlit
+ultralytics
+tensorflow
+tensorflow-hub
+librosa
+soundfile
+matplotlib
+opencv-python
+pandas
+numpy
